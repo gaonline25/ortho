@@ -69,6 +69,7 @@ export default buildConfig({
     'http://127.0.0.1:5500',
     'https://ortho-delta.vercel.app',
     'https://ortho-fl.web.app',
+    'https://ortho-lemon.vercel.app',
   ],
   plugins: [],
 })
